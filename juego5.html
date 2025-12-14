@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tiro al Blanco - Giuliano Game</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body class="juego">
+    <header class="header-juego">
+      <h2>Tiro al Blanco 🎯</h2>
+      <button onclick="volverMenu()">Volver al Menú</button>
+    </header>
+
+    <p>Puntuación: <span id="score5">0</span></p>
+    <p>Tiempo: <span id="timer5">20</span>s</p>
+
+    <canvas id="targetCanvas" width="400" height="400"></canvas>
+
+    <button id="restart5" style="display: none">Reiniciar</button>
+
+    <script src="../js/juego5.js"></script>
+  </body>
+</html>

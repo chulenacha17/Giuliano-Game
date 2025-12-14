@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adivina el Número - Giuliano Game</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body class="juego">
+    <header class="header-juego">
+      <h2>Adivina el Número 🎲</h2>
+      <button onclick="volverMenu()">Volver al Menú</button>
+    </header>
+
+    <div class="guess-box">
+      <p>Estoy pensando un número del <strong>1 al 50</strong></p>
+      <input
+        type="number"
+        id="guessInput"
+        placeholder="Tu número..."
+        min="1"
+        max="50"
+      />
+      <button id="guessBtn">Adivinar</button>
+
+      <p id="message"></p>
+      <p>Intentos: <span id="attempts">0</span></p>
+
+      <button id="restartBtn" style="display: none">Reiniciar</button>
+    </div>
+
+    <script src="../js/juego4.js"></script>
+  </body>
+</html>

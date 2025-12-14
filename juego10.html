@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrera Infinita - Giuliano Game</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body class="juego">
+    <header class="header-juego">
+      <h2>Carrera Infinita 🚗💨</h2>
+      <button onclick="volverMenu()">Volver al Menú</button>
+    </header>
+
+    <p>Puntuación: <span id="score10">0</span></p>
+
+    <canvas id="carCanvas" width="400" height="400"></canvas>
+    <div class="mobile-controls">
+      <button class="btn-move" id="btnLeft">⬅️</button>
+      <button class="btn-move" id="btnRight">➡️</button>
+    </div>
+
+    <button id="restart10" style="display: none">Reiniciar</button>
+    <script src="../js/controles.js"></script>
+    <script src="../js/juego10.js"></script>
+
+    <script src="../js/juego10.js"></script>
+  </body>
+</html>

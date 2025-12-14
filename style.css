@@ -1,0 +1,431 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap");
+
+/* ===== PORTADA ===== */
+body.portada {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle at center, #001f3f, #000814);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Orbitron", sans-serif;
+}
+
+#start-btn {
+  color: #00d9ff;
+  font-size: 4rem;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  text-shadow: 0 0 5px #00d9ff, 0 0 20px #00d9ff, 0 0 40px #0096c7;
+  cursor: pointer;
+  animation: glow 2s infinite alternate, float 3s ease-in-out infinite;
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #00d9ff;
+  }
+  to {
+    text-shadow: 0 0 20px #0096c7;
+  }
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+/* Partículas */
+.particle {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  background: #00d9ff;
+  border-radius: 50%;
+  opacity: 0.7;
+  animation: particleMove 9s linear infinite;
+}
+
+@keyframes particleMove {
+  from {
+    transform: translateY(100vh);
+  }
+  to {
+    transform: translateY(-100px);
+  }
+}
+
+/* ===== MENÚ ===== */
+body.menu {
+  margin: 0;
+  background: linear-gradient(#001f3f, #000814);
+  color: white;
+  font-family: "Orbitron", sans-serif;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+.player-name-box {
+  margin: 15px 0;
+}
+
+.player-name-box input {
+  padding: 8px;
+  width: 180px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: none;
+}
+
+.player-name-box button {
+  padding: 8px 15px;
+  margin-left: 5px;
+  font-size: 1rem;
+  background-color: #0077b6;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.player-name-box button:hover {
+  background-color: #00b4d8;
+}
+
+#welcome {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  color: #00d9ff;
+}
+
+/* === Tarjetas de juegos === */
+.games {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 30px;
+  justify-items: center;
+}
+
+.game-card {
+  background: #003566;
+  width: 150px;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-transform: uppercase;
+  box-shadow: 0 0 12px rgba(0, 217, 255, 0.5);
+}
+
+.game-card:hover {
+  transform: scale(1.1);
+  background: #00b4d8;
+  box-shadow: 0 0 20px #00d9ff;
+}
+/* ===== MEMORY GAME ===== */
+body.juego {
+  background: #001f3f;
+  color: white;
+  font-family: "Orbitron", sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.header-juego {
+  margin-bottom: 20px;
+}
+
+.header-juego button {
+  padding: 8px 15px;
+  margin-left: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #00aaff;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.header-juego button:hover {
+  background-color: #00d9ff;
+}
+
+/* Cards grid */
+.memory-board {
+  display: grid;
+  grid-template-columns: repeat(4, 80px);
+  gap: 15px;
+  justify-content: center;
+}
+
+/* Cartas */
+.card {
+  width: 80px;
+  height: 80px;
+  background: #003566;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0;
+  transition: transform 0.4s;
+}
+
+.card span {
+  font-size: 2.5rem;
+  display: none;
+}
+
+.card.flip span {
+  display: block;
+}
+
+.card.flip img {
+  display: block;
+  font-size: 2rem;
+}
+/* ===== SNAKE GAME ===== */
+#snakeCanvas {
+  background-color: #003566;
+  border: 3px solid #00d9ff;
+  display: block;
+  margin: auto;
+  margin-top: 20px;
+}
+
+/* ===== LABERINTO ===== */
+#mazeCanvas {
+  background-color: #000814;
+  border: 3px solid #00d9ff;
+  display: block;
+  margin: 20px auto;
+}
+/* ===== ADIVINA EL NÚMERO ===== */
+.guess-box {
+  margin-top: 30px;
+  background: #003566;
+  padding: 25px;
+  width: 260px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 12px;
+  color: white;
+  box-shadow: 0 0 10px #00d9ff;
+}
+
+.guess-box input {
+  width: 60%;
+  padding: 6px;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: none;
+  text-align: center;
+}
+
+.guess-box button {
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #00aaff;
+  color: white;
+}
+
+.guess-box button:hover {
+  background: #00d9ff;
+}
+/* ===== TIRO AL BLANCO ===== */
+#targetCanvas {
+  background-color: #001f3f;
+  border: 3px solid #00d9ff;
+  display: block;
+  margin: 20px auto;
+}
+
+#restart5 {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #00aaff;
+  color: white;
+  cursor: pointer;
+}
+
+#restart5:hover {
+  background: #00d9ff;
+}
+/* ===== DODGE GAME ===== */
+#dodgeCanvas {
+  background-color: #001f3f;
+  border: 3px solid #00d9ff;
+  display: block;
+  margin: 20px auto;
+}
+
+#restart6 {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #00aaff;
+  color: white;
+  cursor: pointer;
+}
+
+#restart6:hover {
+  background-color: #00d9ff;
+}
+/* ===== CLICK MASTER ===== */
+#clickCanvas {
+  background-color: #001f3f;
+  border: 3px solid #00d9ff;
+  display: block;
+  margin: 20px auto;
+}
+
+#restart7 {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #00aaff;
+  color: white;
+  cursor: pointer;
+}
+#restart7:hover {
+  background-color: #00d9ff;
+}
+/* ===== TIC TAC TOE ===== */
+.tic-tac-grid {
+  width: 300px;
+  height: 300px;
+  margin: 20px auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.tic-tac-cell {
+  background-color: #003566;
+  font-size: 2.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  color: #00d9ff;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.tic-tac-cell:hover {
+  background-color: #005f99;
+}
+
+#statusText {
+  font-size: 1.3rem;
+  margin-top: 10px;
+}
+
+#restart8 {
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: #00aaff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+#restart8:hover {
+  background: #00d9ff;
+}
+/* ===== ROMPE-LADRILLOS ===== */
+#breakoutCanvas {
+  background-color: #001f3f;
+  border: 3px solid #00d9ff;
+  display: block;
+  margin: 20px auto;
+}
+
+#restart9 {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #00aaff;
+  color: white;
+  cursor: pointer;
+}
+#restart9:hover {
+  background-color: #00d9ff;
+}
+/* ===== CARRERA INFINITA ===== */
+#carCanvas {
+  background-color: #001f3f;
+  border: 3px solid #00d9ff;
+  display: block;
+  margin: 20px auto;
+}
+
+#restart10 {
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #00aaff;
+  color: white;
+  cursor: pointer;
+}
+
+#restart10:hover {
+  background-color: #00d9ff;
+}
+/* ===== CONTROLES MÓVILES (GENÉRICOS) ===== */
+.mobile-controls {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.btn-move {
+  font-size: 2.2rem;
+  padding: 12px 28px;
+  background: #00aaff;
+  border: none;
+  border-radius: 14px;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(0, 217, 255, 0.5);
+  transition: 0.3s;
+}
+
+.btn-move:active {
+  background: #00d9ff;
+  transform: scale(1.1);
+}
+
+/* Ocultar controles móviles en PC */
+@media (min-width: 700px) {
+  .mobile-controls {
+    display: none;
+  }
+}

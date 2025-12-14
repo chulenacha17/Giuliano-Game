@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menú - Giuliano Game</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="menu">
+    <!-- CABECERA -->
+    <header>
+      <h1>Giuliano Game</h1>
+
+      <div class="player-name-box">
+        <input type="text" id="player-name" placeholder="Tu nombre..." />
+        <button id="save-name">Guardar</button>
+      </div>
+
+      <p id="welcome"></p>
+    </header>
+
+    <!-- GRID DE LOS 10 JUEGOS -->
+    <section class="games">
+      <div class="game-card" onclick="openGame(1)">Juego 1</div>
+      <div class="game-card" onclick="openGame(2)">Juego 2</div>
+      <div class="game-card" onclick="openGame(3)">Juego 3</div>
+      <div class="game-card" onclick="openGame(4)">Juego 4</div>
+      <div class="game-card" onclick="openGame(5)">Juego 5</div>
+      <div class="game-card" onclick="openGame(6)">Juego 6</div>
+      <div class="game-card" onclick="openGame(7)">Juego 7</div>
+      <div class="game-card" onclick="openGame(8)">Juego 8</div>
+      <div class="game-card" onclick="openGame(9)">Juego 9</div>
+      <div class="game-card" onclick="openGame(10)">Juego 10</div>
+    </section>
+
+    <script src="js/menu.js"></script>
+  </body>
+</html>
